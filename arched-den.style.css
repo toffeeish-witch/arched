@@ -1,0 +1,93 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww16240\viewh16020\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 /* ================================\
+   THE WILDES \'97 SIMPLE DEN CSS\
+   ================================ */\
+\
+/* base layout */\
+body \{\
+  background: #0e1016 url('https://i.postimg.cc/MTdLVxFJ/robin-canfield-9s-Et7c-Xlh2E-unsplash.jpg')\
+    center/cover fixed no-repeat;\
+  color: #e4e4e4;\
+  font-family: 'EB Garamond', serif;\
+  line-height: 1.85;\
+  text-shadow: 0 0 2px #ffffff14;\
+\}\
+\
+/* container */\
+#content \{\
+  max-width: 780px;\
+  margin: 40px auto;\
+  border: 2px solid #bfbfbf;\
+  border-radius: 14px;\
+  background: rgba(14, 16, 22, 0.55);\
+  box-shadow: 0 0 18px #bfbfbf20, inset 0 0 10px #ffffff10;\
+  padding: 34px 38px;\
+\}\
+\
+/* headings */\
+h1, h2, h3 \{\
+  font-family: 'Crimson Text', 'EB Garamond', serif;\
+  color: #f3f5ff;\
+  text-align: center;\
+  text-shadow: 0 0 10px #bfc6d9;\
+\}\
+\
+/* links */\
+a \{\
+  color: #bfbfbf;\
+  text-decoration: none;\
+\}\
+a:hover \{\
+  text-decoration: underline;\
+\}\
+\
+/* --------------------------------\
+   WOLF HEADSHOTS \'97 ARCHED STYLE\
+   -------------------------------- */\
+img.wolfAvatar,\
+.caveContainer img,\
+a[href*="/wolf/"] > img.wolfAvatar \{\
+  display: block;\
+  width: 80px;\
+  height: 90px;\
+  object-fit: cover;\
+  margin: 4px auto;\
+  border: none;\
+  border-radius: 0;\
+\
+  /* arched mask */\
+  -webkit-mask:\
+    radial-gradient(closest-side at 50% 0, #000 99.5%, transparent 100%) top / 100% 58% no-repeat,\
+    linear-gradient(#000 0 0) bottom / 100% 42% no-repeat;\
+          mask:\
+    radial-gradient(closest-side at 50% 0, #000 99.5%, transparent 100%) top / 100% 58% no-repeat,\
+    linear-gradient(#000 0 0) bottom / 100% 42% no-repeat;\
+\
+  box-shadow: 0 0 0 1px #bfbfbf;\
+\}\
+\
+/* optional: spacing around wolf cards */\
+.caveContainer \{\
+  background: rgba(24, 24, 24, 0.88);\
+  border: 1px solid #bfbfbf;\
+  border-radius: 8px;\
+  padding: 10px;\
+  margin-bottom: 20px;\
+\}\
+\
+/* remove default Wolvden box colors */\
+.caveHeader, .packHeader \{\
+  background: rgba(24, 24, 24, 0.85);\
+  border: 1px solid #bfbfbf;\
+  border-radius: 6px;\
+  color: #f3f5ff;\
+\}\
+\
+\
+}
