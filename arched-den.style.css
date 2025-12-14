@@ -1,4 +1,4 @@
-/* ——— Simple arched headshots (Den page) ——— */
+/* ——— Simple arched headshots ——— */
 img.wolfAvatar {
   width: 80px;               /* default headshot size */
   height: 90px;              /* a bit taller for the arch */
@@ -8,7 +8,7 @@ img.wolfAvatar {
   border: none;
   border-radius: 0;
 
-  /* Arch top (works in modern browsers) */
+  /* Arch top */
   -webkit-mask:
     radial-gradient(closest-side at 50% 0, #000 99.5%, transparent 100%) top / 100% 58% no-repeat,
     linear-gradient(#000 0 0) bottom / 100% 42% no-repeat;
@@ -17,9 +17,3 @@ img.wolfAvatar {
     linear-gradient(#000 0 0) bottom / 100% 42% no-repeat;
 }
 
-/* Fallback if mask isn’t supported (approximate arch) */
-@supports not ((mask: url(#)) or (-webkit-mask: url(#))) {
-  img.wolfAvatar {
-    clip-path: path("M0,60 Q40,0 80,60 L80,90 L0,90 Z");
-  }
-}
